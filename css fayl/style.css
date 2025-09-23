@@ -79,6 +79,7 @@ a{
   border-radius: 10px;
   margin-left: 100px;
   margin-right: 100px;
+  object-fit: cover;
 }
 .garery{
   display: flex;
@@ -154,6 +155,9 @@ a{
   height: 502px;
   radius: 15px;
   background-color: #F6F6F6;
+  border-radius: 15px;
+  margin-bottom: 10px;
+  padding: 10px;
 }
 .sen{
   width: 393px;
@@ -161,4 +165,26 @@ a{
   angle: 0 deg;
   opacity: 1;
   border-radius: 15px;
+}
+.qwer{
+  display: flex;
+}
+.more{
+  margin-top: -40px;
+  margin-left: 50px;
+  width: 120px;
+  height: 10px;
+  padding: 17px 343px;
+  background-color:#EAEAEA;
+  border-radius: 10px;
+}
+.morem{
+  font-family: Rubik;
+  font-weight: 500;
+  font-size: 16px;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #000000;
 }
